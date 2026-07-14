@@ -1,0 +1,35 @@
+2026-06-21 18:04:55.150: [INFO] VisibilityChanged: 0
+2026-06-21 18:04:55.263: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.275: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.285: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.297: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.308: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.320: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.331: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.343: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.353: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.360: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.369: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-06-21 18:04:55.389: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-06-21 18:04:55.389: [INFO] OnDoneLoading sync enabled: 0
+2026-06-21 18:04:55.405: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-01 10:29:13.540: [INFO] VisibilityChanged: 0
+2026-07-01 10:29:13.613: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-01 10:29:13.613: [INFO] OnDoneLoading sync enabled: 0
+2026-07-01 10:29:13.622: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-01 11:05:11.853: [INFO] VisibilityChanged: 0
+2026-07-01 11:05:11.957: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-01 11:05:11.957: [INFO] OnDoneLoading sync enabled: 0
+2026-07-01 11:05:11.970: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 09:13:02.537: [INFO] VisibilityChanged: 0
+2026-07-02 09:13:02.699: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 09:13:02.704: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-02 09:13:02.704: [INFO] OnDoneLoading sync enabled: 0
+2026-07-02 11:14:34.098: [INFO] VisibilityChanged: 0
+2026-07-02 11:14:34.262: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 11:14:34.265: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-02 11:14:34.265: [INFO] OnDoneLoading sync enabled: 0
+2026-07-02 11:31:54.713: [INFO] VisibilityChanged: 0
+2026-07-02 11:31:54.830: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 11:31:54.834: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-02 11:31:54.834: [INFO] OnDoneLoading sync enabled: 0

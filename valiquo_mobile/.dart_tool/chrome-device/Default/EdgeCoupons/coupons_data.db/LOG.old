@@ -1,0 +1,9 @@
+2026/07/02-12:15:34.801 44c8 Reusing MANIFEST C:\Users\lenov\AppData\Local\Temp\flutter_tools.26309c12\flutter_tools_chrome_device.1898b99a\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/07/02-12:15:34.805 44c8 Recovering log #13
+2026/07/02-12:15:34.808 44c8 Reusing old log C:\Users\lenov\AppData\Local\Temp\flutter_tools.26309c12\flutter_tools_chrome_device.1898b99a\Default\EdgeCoupons/coupons_data.db/000013.log 
+2026/07/02-12:15:34.811 44c8 Delete type=0 #4
+2026/07/02-12:15:34.811 44c8 Delete type=0 #7
+2026/07/02-12:15:34.811 44c8 Delete type=0 #10
+2026/07/02-12:15:35.795 bf0 Level-0 table #17: started
+2026/07/02-12:15:35.801 bf0 Level-0 table #17: 683004 bytes OK
+2026/07/02-12:15:35.806 bf0 Delete type=0 #13

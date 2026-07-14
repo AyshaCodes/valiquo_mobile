@@ -1,0 +1,264 @@
+2026-06-21 18:04:54.726: [INFO][Sync] Reset engine, reason: 8
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Bookmarks
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Preferences
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Passwords
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Autofill Profiles
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Autofill
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Extensions
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Sessions
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Extension settings
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: History Delete Directives
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Device Info
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: User Consents
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Send Tab To Self
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Web Apps
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: History
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Saved Tab Group
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Edge E Drop
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Edge Wallet
+2026-06-21 18:04:54.727: [INFO][Sync] Stopped: Edge Workspace
+2026-06-21 18:04:54.727: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-06-21 18:04:55.392: [INFO][Sync] Reset engine, reason: 8
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Bookmarks
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Preferences
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Passwords
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Autofill Profiles
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Autofill
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Extensions
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Sessions
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Extension settings
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: History Delete Directives
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Device Info
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: User Consents
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Send Tab To Self
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Web Apps
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: History
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Saved Tab Group
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Edge E Drop
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Edge Wallet
+2026-06-21 18:04:55.392: [INFO][Sync] Stopped: Edge Workspace
+2026-06-21 18:23:15.198: [INFO][Sync] Reset engine, reason: 0
+2026-07-01 10:29:13.384: [INFO][Sync] Reset engine, reason: 8
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Bookmarks
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Preferences
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Passwords
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Autofill
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Extensions
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Sessions
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Extension settings
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: History Delete Directives
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Device Info
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: User Consents
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Web Apps
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: History
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Edge E Drop
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Edge Wallet
+2026-07-01 10:29:13.384: [INFO][Sync] Stopped: Edge Workspace
+2026-07-01 10:29:13.384: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-07-01 10:29:13.614: [INFO][Sync] Reset engine, reason: 8
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Bookmarks
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Preferences
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Passwords
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Autofill
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Extensions
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Sessions
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Extension settings
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: History Delete Directives
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Device Info
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: User Consents
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Web Apps
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: History
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Edge E Drop
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Edge Wallet
+2026-07-01 10:29:13.614: [INFO][Sync] Stopped: Edge Workspace
+2026-07-01 10:37:52.791: [INFO][Sync] Reset engine, reason: 0
+2026-07-01 11:05:11.535: [INFO][Sync] Reset engine, reason: 8
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Bookmarks
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Preferences
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Passwords
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Autofill
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Extensions
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Sessions
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Extension settings
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: History Delete Directives
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Device Info
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: User Consents
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Web Apps
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: History
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Edge E Drop
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Edge Wallet
+2026-07-01 11:05:11.535: [INFO][Sync] Stopped: Edge Workspace
+2026-07-01 11:05:11.535: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-07-01 11:05:11.959: [INFO][Sync] Reset engine, reason: 8
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Bookmarks
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Preferences
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Passwords
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Autofill
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Extensions
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Sessions
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Extension settings
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: History Delete Directives
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Device Info
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: User Consents
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Web Apps
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: History
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Edge E Drop
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Edge Wallet
+2026-07-01 11:05:11.959: [INFO][Sync] Stopped: Edge Workspace
+2026-07-01 11:43:45.127: [INFO][Sync] Reset engine, reason: 0
+2026-07-02 09:13:01.977: [INFO][Sync] Reset engine, reason: 8
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Bookmarks
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Preferences
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Passwords
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Autofill
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Extensions
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Sessions
+2026-07-02 09:13:01.977: [INFO][Sync] Stopped: Extension settings
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: History Delete Directives
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Device Info
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: User Consents
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Web Apps
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: History
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Edge E Drop
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Edge Wallet
+2026-07-02 09:13:01.978: [INFO][Sync] Stopped: Edge Workspace
+2026-07-02 09:13:01.980: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-07-02 09:13:02.682: [INFO][Sync] Reset engine, reason: 8
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Bookmarks
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Preferences
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Passwords
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Autofill
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Extensions
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Sessions
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Extension settings
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: History Delete Directives
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Device Info
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: User Consents
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Web Apps
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: History
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Edge E Drop
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Edge Wallet
+2026-07-02 09:13:02.682: [INFO][Sync] Stopped: Edge Workspace
+2026-07-02 09:49:24.067: [INFO][Sync] Reset engine, reason: 0
+2026-07-02 11:14:33.774: [INFO][Sync] Reset engine, reason: 8
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Bookmarks
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Preferences
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Passwords
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Autofill
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Extensions
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Sessions
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Extension settings
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: History Delete Directives
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Device Info
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: User Consents
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Web Apps
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: History
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Edge E Drop
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Edge Wallet
+2026-07-02 11:14:33.774: [INFO][Sync] Stopped: Edge Workspace
+2026-07-02 11:14:33.775: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-07-02 11:14:34.250: [INFO][Sync] Reset engine, reason: 8
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Bookmarks
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Preferences
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Passwords
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Autofill
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Extensions
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Sessions
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Extension settings
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: History Delete Directives
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Device Info
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: User Consents
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Web Apps
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: History
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Edge E Drop
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Edge Wallet
+2026-07-02 11:14:34.250: [INFO][Sync] Stopped: Edge Workspace
+2026-07-02 11:24:45.339: [INFO][Sync] Reset engine, reason: 0
+2026-07-02 11:31:54.314: [INFO][Sync] Reset engine, reason: 8
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Bookmarks
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Preferences
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Passwords
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Autofill
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Extensions
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Sessions
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Extension settings
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: History Delete Directives
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Device Info
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: User Consents
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Web Apps
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: History
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Edge E Drop
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Edge Wallet
+2026-07-02 11:31:54.314: [INFO][Sync] Stopped: Edge Workspace
+2026-07-02 11:31:54.314: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-07-02 11:31:54.821: [INFO][Sync] Reset engine, reason: 8
+2026-07-02 11:31:54.821: [INFO][Sync] Stopped: Bookmarks
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Preferences
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Passwords
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Autofill Profiles
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Autofill
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Extensions
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Sessions
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Extension settings
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: History Delete Directives
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Device Info
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: User Consents
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Send Tab To Self
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Web Apps
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: History
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Saved Tab Group
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Edge E Drop
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Edge Wallet
+2026-07-02 11:31:54.822: [INFO][Sync] Stopped: Edge Workspace
+2026-07-02 12:04:34.438: [INFO][Sync] Reset engine, reason: 0

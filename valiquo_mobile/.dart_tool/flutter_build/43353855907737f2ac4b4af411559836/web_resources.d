@@ -1,0 +1,1 @@
+ C:\\Users\\lenov\\Downloads\\project\\valiquo_mobile\\build\\web\\manifest.json:  C:\\Users\\lenov\\Downloads\\project\\valiquo_mobile\\web\\index.html C:\\Users\\lenov\\Downloads\\project\\valiquo_mobile\\web\\manifest.json
